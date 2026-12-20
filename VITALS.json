@@ -7,25 +7,25 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-19T09:23:20Z",
-  "date": "2026-12-19",
+  "collected_at": "2026-12-20T09:31:05Z",
+  "date": "2026-12-20",
   "derived": {
-    "clones_last_30d": 241,
+    "clones_last_30d": 240,
     "clones_last_7d": 43,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 155,
+      "unique_cloners": 154,
       "unique_visitors": 2
     },
-    "history_days": 152,
+    "history_days": 153,
     "per_30d": {
-      "clones": 188.7,
+      "clones": 190.1,
       "downloads_gained": 0.0,
       "stars_gained": 0.2,
-      "unique_cloners": 130.7,
+      "unique_cloners": 131.4,
       "unique_visitors": 1.4,
       "views": 1.6
     },
@@ -40,28 +40,28 @@
     "stars_gained_7d": 0,
     "stars_now": 1,
     "totals": {
-      "clones": 950,
+      "clones": 963,
       "downloads_gained": 0,
       "stars_gained": 1,
-      "unique_cloners": 658,
+      "unique_cloners": 666,
       "unique_visitors": 7,
       "views": 8
     },
-    "tracking_days": 151,
+    "tracking_days": 152,
     "tracking_since": "2026-07-22",
     "views_last_30d": 2,
     "views_last_7d": 1,
     "views_prev_7d": 0,
     "windows": {
       "30d": {
-        "clones": 241,
+        "clones": 240,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 2,
         "views": 2
       },
       "365d": {
-        "clones": 950,
+        "clones": 963,
         "downloads_gained": 0,
         "stars_gained": 1,
         "unique_visitors": 7,
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-18T09:48:28Z",
-    "size_kb": 213
+    "pushed_at": "2026-12-19T09:23:24Z",
+    "size_kb": 215
   },
   "popularity": {
     "forks": 0,
@@ -97,10 +97,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-12-05": {
-        "count": 14,
-        "uniques": 9
-      },
       "2026-12-06": {
         "count": 1,
         "uniques": 1
@@ -152,6 +148,10 @@
       "2026-12-18": {
         "count": 3,
         "uniques": 2
+      },
+      "2026-12-19": {
+        "count": 13,
+        "uniques": 8
       }
     },
     "paths": [
@@ -169,10 +169,6 @@
       }
     ],
     "views": {
-      "2026-12-05": {
-        "count": 0,
-        "uniques": 0
-      },
       "2026-12-06": {
         "count": 0,
         "uniques": 0
@@ -222,6 +218,10 @@
         "uniques": 0
       },
       "2026-12-18": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-19": {
         "count": 0,
         "uniques": 0
       }
